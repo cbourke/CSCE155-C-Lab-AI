@@ -18,4 +18,4 @@ kaprekarUtils.o: kaprekar_utils.c kaprekar_utils.h
 	$(CC) $(CFLAGS) kaprekar_utils.c -c -o kaprekarUtils.o
 
 clean:
-	rm -f *.o *~ kaprekarDemo kaprekarTest kaprekarTestCmocka
+	rm -rf *.o *~ kaprekarDemo kaprekarTest kaprekarTestCmocka *.dSYM
