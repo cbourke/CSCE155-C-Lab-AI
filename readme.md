@@ -62,7 +62,7 @@ regarding the use of AI.
 
 Generative AI can be a very useful tool, but it does have a lot of risks.  
 It is not always correct (even though it can be *confidently* incorrect),
-it can [hallucinate](https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence),
+it can [hallucinate](https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)),
 or it may just not have been trained on the relevant information to give
 an answer.  When using AI, the following guidelines are recommended.
 
@@ -179,7 +179,7 @@ bool function(int n) {
 }
 ```
 
-How good was the AI at inferring what the code was supposed to do?  Did it
+How good was the AI at inferring what the code **is supposed** to do?  Did it
 provide a helpful walkthough of the code and how it operates?  
 
 ### Compiling
