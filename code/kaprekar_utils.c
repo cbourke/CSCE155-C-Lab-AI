@@ -15,7 +15,7 @@ bool isKaprekar(int n) {
   long square = n * (long) n;
   //compute the number of digits of the square
   int numDigits = (int) log10(n) + 1;
-  //int numDigits = (int) log10(n) + 1;
+  //setup the modulus and create variables for the loop
   long modulus = 0;
   long first, second;
 
