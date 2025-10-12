@@ -4,6 +4,12 @@
 [College of Engineering](https://engineering.unl.edu/)  
 [University of Nebraska-Lincoln](https://unl.edu)  
 
+> "Machinery does as I command.  That's how it should be.  Anything else
+> is mechanthroporphism.  You don't treat a lump of moving metal as an
+> equal and ask it pretty please to do what you'd like.  Who's in charge
+> here us or them?"  -- Peter Hamilton, Pandora's Star
+
+
 This lab introduces you using generative artificial intelligence to
 help you code, test, and debug code and demonstrates its pitfalls and
 limitations.
