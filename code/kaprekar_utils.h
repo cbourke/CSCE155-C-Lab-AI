@@ -1,3 +1,5 @@
+#include <stdbool.h>
+
 /**
  * <p>This function tests whether the given input <code>n</code>
  * is a Kaprekar number or not.  A Kaprekar number is a non-negative
