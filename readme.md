@@ -187,8 +187,8 @@ provide a helpful walkthough of the code and how it operates?
 Is the AI better at helping to diagnose compiler errors than the compiler?
 
 Try building the project in the `code` directory using `make all`.  You'll
-find that there are several compiler errors.  Read the errors and see if you
-understand them and how you would go about fixing them.  Before you do, prompt
+find that there is a compiler error.  Read the error and see if you
+understand it and how you would go about fixing it.  Before you do, prompt
 your AI with:
 
 `The following C code is not compiling, why and how do I fix it?`
